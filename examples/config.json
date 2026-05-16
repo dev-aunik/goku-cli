@@ -1,0 +1,5 @@
+{
+  "app": "goku",
+  "port": 8000,
+  "debug": true
+}
